@@ -3,7 +3,7 @@ export const personal = {
   role: "Engenheiro de Software .NET",
   tagline: "Construo APIs e interfaces que escalam",
   description:
-    "Iniciei com C++ em jogos, migrei para C# na graduação e nunca mais saí do ecossistema Microsoft. Hoje sou Engenheiro de Software Pleno na Alutal e mantenho um SaaS em produção.",
+    "Iniciei com C++ em jogos, migrei para C# na graduação e nunca mais saí do ecossistema Microsoft. Hoje sou Engenheiro de Software Pleno na Alutal e mantenho 3 SaaS em produção.",
   email: "victortm2508@gmail.com",
   github: "https://github.com/VictorTMendes",
   instagram: "https://instagram.com/victorteixeirz",
