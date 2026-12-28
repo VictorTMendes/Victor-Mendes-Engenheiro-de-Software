@@ -138,7 +138,7 @@ export const experience = [
   {
     company: "Autônomo",
     role: "Desenvolvedor Freelance",
-    period: "Início em ago 2024",
+    period: "Ago 2024 — presente",
     description: ["Desenvolvimento de softwares sob demanda"],
     stack: [],
   },
