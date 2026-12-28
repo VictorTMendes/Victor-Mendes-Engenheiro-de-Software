@@ -5,8 +5,8 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 import { personal } from "@/data";
 
 const stats = [
-  { value: "1+", label: "ano de experiência profissional" },
-  { value: "1", label: "SaaS em produção" },
+  { value: "2+", label: "anos de experiência profissional" },
+  { value: "3", label: "SaaS em produção" },
   { value: "13mo", label: "junior → pleno" },
 ];
 
