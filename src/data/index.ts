@@ -65,6 +65,7 @@ export const stack = [
     items: [
       { name: "Docker", icon: "docker" },
       { name: "AWS", icon: "aws" },
+      { name: "Azure", icon: "azure" },
       { name: "Oracle Cloud", icon: "oracle" },
       { name: "IIS", icon: "iis" },
       { name: "Git / GitHub", icon: "git" },
