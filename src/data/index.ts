@@ -135,4 +135,11 @@ export const experience = [
     ],
     stack: ["ASP.NET Core", "TypeScript", "React Native", "Node.js", "SQL Server", "RabbitMQ", "AWS", "Docker", "SAP B1", "IIS"],
   },
+  {
+    company: "Autônomo",
+    role: "Desenvolvedor Freelance",
+    period: "Início em ago 2024",
+    description: ["Desenvolvimento de softwares sob demanda"],
+    stack: [],
+  },
 ];
